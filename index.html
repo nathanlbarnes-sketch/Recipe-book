@@ -1,0 +1,182 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
+  <title>The Barnes Family Scratch Kitchen Ledger</title>
+  <meta name="apple-mobile-web-app-capable" content="yes" />
+  <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent" />
+  <meta name="apple-mobile-web-app-title" content="Barnes Ledger" />
+  <meta name="theme-color" content="#181716" />
+  <link rel="manifest" href="manifest.json" />
+  <link rel="apple-touch-icon" href="apple-touch-icon.png" />
+  <link rel="icon" type="image/svg+xml" href="icon.svg" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Playfair+Display:ital,wght@0,500;0,600;0,700;1,500&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <!-- Persistent Active Timers Bar (Docked Top) -->
+  <div id="timer-bar" class="timer-bar hidden" aria-live="polite">
+    <div id="timer-list" class="timer-list"></div>
+  </div>
+
+  <!-- Top Navigation Chrome -->
+  <header class="top-bar">
+    <div class="top-bar-left">
+      <button id="btn-toc" class="btn-icon" aria-label="Open Table of Contents">
+        <span class="icon-lines"></span>
+        <span class="btn-label">Recipes</span>
+      </button>
+      <div class="brand-lockup" id="brand-home" role="button" tabindex="0">
+        <span class="brand-full">The Barnes Family Scratch Kitchen Ledger</span>
+        <span class="brand-short">Barnes Ledger</span>
+      </div>
+    </div>
+
+    <div class="top-bar-right">
+      <div id="wake-badge" class="wake-badge hidden" title="Screen Wake Lock Active">
+        <span class="wake-dot"></span>
+        <span>Screen Awake</span>
+      </div>
+
+      <div class="unit-toggle" role="group" aria-label="Measurement Units">
+        <button class="unit-btn active" data-unit="us">US</button>
+        <button class="unit-btn" data-unit="grams">Grams</button>
+      </div>
+
+      <button id="btn-exit-cook" class="btn-outline hidden">Back to Book</button>
+    </div>
+  </header>
+
+  <!-- Main Stage -->
+  <main id="app-stage" class="app-stage">
+    <!-- VIEW 1: BOOK MODE -->
+    <section id="view-book" class="view view-book">
+      <div class="book-shell" id="book-shell">
+        <button id="btn-prev-page" class="page-edge page-edge-left" aria-label="Previous Recipe">
+          <span>&#8249;</span>
+        </button>
+
+        <article class="book-spread" id="book-spread">
+          <!-- Left Page -->
+          <div class="book-page book-page-left" id="book-left"></div>
+          <!-- Center Spine Shadow -->
+          <div class="book-spine" aria-hidden="true"></div>
+          <!-- Right Page -->
+          <div class="book-page book-page-right" id="book-right"></div>
+        </article>
+
+        <button id="btn-next-page" class="page-edge page-edge-right" aria-label="Next Recipe">
+          <span>&#8250;</span>
+        </button>
+      </div>
+
+      <footer class="book-footer">
+        <span id="page-indicator" class="page-indicator"></span>
+        <span class="swipe-hint">Swipe or tap edges to turn pages</span>
+      </footer>
+    </section>
+
+    <!-- VIEW 2: PRE-FLIGHT INGREDIENT & EQUIPMENT VERIFICATION -->
+    <section id="view-preflight" class="view view-preflight hidden">
+      <div class="preflight-card">
+        <div class="preflight-header">
+          <div>
+            <p class="eyebrow">Pre-Flight Mise en Place</p>
+            <h1 id="pf-title" class="serif-title">Let's Verify Ingredients</h1>
+            <p id="pf-subtitle" class="muted-text"></p>
+          </div>
+          <div class="preflight-controls">
+            <div class="scale-control" role="group" aria-label="Batch Scale">
+              <span class="control-label">Batch:</span>
+              <button class="scale-btn" data-scale="0.5">0.5&times;</button>
+              <button class="scale-btn active" data-scale="1">1&times;</button>
+              <button class="scale-btn" data-scale="2">2&times;</button>
+            </div>
+          </div>
+        </div>
+
+        <div id="pf-equipment-wrap" class="equipment-box"></div>
+        <div id="pf-ingredients-wrap" class="pf-ingredients-grid"></div>
+
+        <div class="preflight-footer">
+          <div class="pf-progress-wrap">
+            <span id="pf-progress-text">0 of 0 verified</span>
+            <button id="btn-pf-skip" class="btn-link">Skip check &rarr;</button>
+          </div>
+          <button id="btn-start-cooking" class="btn-brass btn-large" disabled>
+            All Set &mdash; Start Cooking
+          </button>
+        </div>
+      </div>
+    </section>
+
+    <!-- VIEW 3: SPLIT COUNTER VIEW ("LET'S MAKE IT" COOK MODE) -->
+    <section id="view-cook" class="view view-cook hidden">
+      <div class="cook-subheader">
+        <div class="cook-title-group">
+          <span id="cook-category" class="eyebrow"></span>
+          <h1 id="cook-title" class="serif-title"></h1>
+        </div>
+        <div class="cook-toolbar">
+          <div class="scale-control" role="group" aria-label="Batch Scale">
+            <span class="control-label">Scale:</span>
+            <button class="scale-btn" data-scale="0.5">0.5&times;</button>
+            <button class="scale-btn active" data-scale="1">1&times;</button>
+            <button class="scale-btn" data-scale="2">2&times;</button>
+          </div>
+          <button id="btn-reset-progress" class="btn-outline btn-sm" title="Clear checked ingredients and steps">Reset Progress</button>
+        </div>
+      </div>
+
+      <div class="split-counter">
+        <!-- Left Pinned Ingredients Column -->
+        <aside class="counter-ingredients" id="cook-ingredients"></aside>
+        <!-- Right Oversized Steps Column -->
+        <div class="counter-steps" id="cook-steps"></div>
+      </div>
+    </section>
+  </main>
+
+  <!-- Table of Contents Drawer -->
+  <div id="toc-backdrop" class="drawer-backdrop hidden"></div>
+  <aside id="toc-drawer" class="drawer hidden" aria-label="Table of Contents">
+    <div class="drawer-header">
+      <div>
+        <p class="eyebrow">Table of Contents</p>
+        <h2 class="serif-title">Master Ledger</h2>
+      </div>
+      <button id="btn-close-toc" class="btn-close" aria-label="Close">&times;</button>
+    </div>
+    <div id="toc-list" class="drawer-body"></div>
+    <div class="drawer-footer">
+      <button id="btn-submit-recipe" class="btn-brass btn-full">+ I Have a New Recipe</button>
+      <p class="drawer-note">Submissions are reviewed before joining the family ledger.</p>
+    </div>
+  </aside>
+
+  <!-- Photo Lightbox Modal -->
+  <div id="lightbox" class="modal hidden" role="dialog" aria-modal="true" aria-label="Photo Viewer">
+    <button id="btn-close-lightbox" class="modal-close" aria-label="Close">&times;</button>
+    <div class="lightbox-content">
+      <img id="lightbox-img" src="" alt="" />
+      <p id="lightbox-caption" class="lightbox-caption"></p>
+    </div>
+  </div>
+
+  <!-- Community Submission Modal (Add My Photo / I Have a New Recipe) -->
+  <div id="submit-modal" class="modal hidden" role="dialog" aria-modal="true">
+    <div class="modal-card">
+      <button id="btn-close-submit" class="modal-close-inline" aria-label="Close">&times;</button>
+      <p id="submit-eyebrow" class="eyebrow"></p>
+      <h2 id="submit-title" class="serif-title"></h2>
+      <p id="submit-desc" class="muted-text"></p>
+      <div id="submit-body" class="submit-body"></div>
+    </div>
+  </div>
+
+  <script src="app.js"></script>
+</body>
+</html>

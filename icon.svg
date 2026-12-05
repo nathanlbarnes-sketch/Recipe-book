@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512">
+  <defs>
+    <linearGradient id="wood" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#2E2119"/>
+      <stop offset="100%" stop-color="#171412"/>
+    </linearGradient>
+    <linearGradient id="brass" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#E3B368"/>
+      <stop offset="50%" stop-color="#C98A3E"/>
+      <stop offset="100%" stop-color="#9A6222"/>
+    </linearGradient>
+  </defs>
+  <rect width="512" height="512" rx="96" fill="url(#wood)"/>
+  <rect x="28" y="28" width="456" height="456" rx="74" fill="none" stroke="url(#brass)" stroke-width="6" opacity="0.8"/>
+  <rect x="44" y="44" width="424" height="424" rx="62" fill="none" stroke="#C98A3E" stroke-width="2" opacity="0.45"/>
+  <!-- Handle -->
+  <rect x="242" y="294" width="28" height="86" rx="14" fill="#C98A3E"/>
+  <circle cx="256" cy="356" r="6" fill="#261D17"/>
+  <!-- Skillet body -->
+  <circle cx="256" cy="206" r="96" fill="#181716" stroke="url(#brass)" stroke-width="14"/>
+  <circle cx="256" cy="206" r="78" fill="none" stroke="#C98A3E" stroke-width="3" opacity="0.5"/>
+  <text x="256" y="242" text-anchor="middle" font-family="Georgia, 'Times New Roman', serif" font-size="112" font-weight="bold" fill="#E3B368">B</text>
+  <text x="256" y="430" text-anchor="middle" font-family="Georgia, 'Times New Roman', serif" font-size="28" letter-spacing="4" fill="#F2ECE1" opacity="0.9">BARNES LEDGER</text>
+</svg>

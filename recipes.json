@@ -1,0 +1,863 @@
+{
+  "meta": {
+    "title": "The Barnes Family Scratch Kitchen Ledger",
+    "shortTitle": "Barnes Ledger",
+    "subtitle": "Heirloom Scratch Recipes & Kitchen Craft",
+    "version": "1.0",
+    "forms": {
+      "photoSubmitUrl": "",
+      "recipeSubmitUrl": "",
+      "note": "Paste your Google Form or Formspree URLs above to enable live one-tap submissions."
+    }
+  },
+  "recipes": [
+    {
+      "id": "barnes-fudgy-brownies",
+      "title": "The Barnes Signature Fudgy Brownies",
+      "category": "Desserts",
+      "tagline": "Rich lard-based 9×13 stoneware brownies finished with a caramelized brown-butter maple bacon glaze.",
+      "heroPhoto": "",
+      "heroCaption": "9×13 ceramic stoneware bake with caramelized brown-butter maple bacon glaze",
+      "gallery": [],
+      "communityPhotos": [],
+      "stats": {
+        "prep": "20 min",
+        "cook": "33–36 min",
+        "yield": "18–24 squares",
+        "temp": "350°F"
+      },
+      "equipment": [
+        "9×13 ceramic stoneware baking dish",
+        "Light-colored saucepan (for watching butter brown)",
+        "Fine-mesh sifter (for powdered sugar)",
+        "Large mixing bowl, whisk, and rubber spatula"
+      ],
+      "ingredientGroups": [
+        {
+          "name": "Master Brownie Base",
+          "items": [
+            {
+              "id": "br-lard",
+              "amount": 14,
+              "unit": "tbsp",
+              "grams": 180,
+              "name": "quality lard, melted"
+            },
+            {
+              "id": "br-oil",
+              "amount": 4,
+              "unit": "tbsp",
+              "grams": 56,
+              "name": "vegetable oil"
+            },
+            {
+              "id": "br-wsugar",
+              "amount": 1.5,
+              "unit": "cups",
+              "grams": 300,
+              "name": "white sugar"
+            },
+            {
+              "id": "br-bsugar",
+              "amount": 1,
+              "unit": "cup",
+              "grams": 213,
+              "name": "packed light brown sugar"
+            },
+            {
+              "id": "br-eggs",
+              "amount": 4,
+              "unit": "large",
+              "grams": 200,
+              "name": "eggs, room temperature"
+            },
+            {
+              "id": "br-van1",
+              "amount": 4,
+              "unit": "tsp",
+              "grams": 16,
+              "name": "vanilla extract"
+            },
+            {
+              "id": "br-cocoa",
+              "amount": 1.5,
+              "unit": "cups",
+              "grams": 128,
+              "name": "Hershey's unsweetened cocoa powder"
+            },
+            {
+              "id": "br-flour",
+              "amount": 1,
+              "unit": "cup",
+              "grams": 120,
+              "name": "all-purpose flour"
+            },
+            {
+              "id": "br-bp",
+              "amount": 0.25,
+              "unit": "tsp",
+              "grams": 1,
+              "name": "baking powder"
+            },
+            {
+              "id": "br-salt1",
+              "amount": 0.5,
+              "unit": "tsp",
+              "grams": 3,
+              "name": "sea salt"
+            }
+          ]
+        },
+        {
+          "name": "Caramelized Brown-Butter Maple Bacon Glaze",
+          "items": [
+            {
+              "id": "gl-butter",
+              "amount": 3,
+              "unit": "tbsp",
+              "grams": 42,
+              "name": "unsalted butter"
+            },
+            {
+              "id": "gl-maple",
+              "amount": 0.5,
+              "unit": "cup",
+              "grams": 156,
+              "name": "pure maple syrup (Grade A Dark or Very Dark)"
+            },
+            {
+              "id": "gl-psugar",
+              "amount": 1.5,
+              "unit": "cups",
+              "grams": 170,
+              "name": "sifted powdered sugar"
+            },
+            {
+              "id": "gl-van2",
+              "amount": 0.25,
+              "unit": "tsp",
+              "grams": 1,
+              "name": "vanilla extract"
+            },
+            {
+              "id": "gl-mflav",
+              "amount": 6,
+              "unit": "drops",
+              "grams": null,
+              "name": "natural maple flavoring (5–6 drops)"
+            },
+            {
+              "id": "gl-salt2",
+              "amount": null,
+              "unit": "pinch",
+              "grams": null,
+              "name": "sea salt"
+            },
+            {
+              "id": "gl-bacon",
+              "amount": 0.75,
+              "unit": "cup",
+              "grams": 85,
+              "name": "crispy bacon bits (1/2 to 3/4 cup)"
+            }
+          ]
+        }
+      ],
+      "steps": [
+        {
+          "id": "br-s1",
+          "type": "step",
+          "title": "Preheat & Prep Stoneware",
+          "text": "Preheat the oven to 350°F and lightly grease or parchment-line your 9×13 ceramic stoneware baking dish."
+        },
+        {
+          "id": "br-s2",
+          "type": "step",
+          "title": "Whisk Fats & Sugars",
+          "text": "In a large bowl, whisk together {{br-lard}} melted lard, {{br-oil}} vegetable oil, {{br-wsugar}} white sugar, and {{br-bsugar}} packed light brown sugar until smooth and glossy."
+        },
+        {
+          "id": "br-s3",
+          "type": "step",
+          "title": "Beat in Eggs & Vanilla",
+          "text": "Beat in {{br-eggs}} room-temperature eggs and {{br-van1}} vanilla extract until thoroughly combined."
+        },
+        {
+          "id": "br-s4",
+          "type": "step",
+          "title": "Fold in Dry Ingredients",
+          "text": "Whisk together {{br-cocoa}} cocoa powder, {{br-flour}} all-purpose flour, {{br-bp}} baking powder, and {{br-salt1}} sea salt, then fold gently into the wet mixture just until no dry streaks remain."
+        },
+        {
+          "id": "br-s5",
+          "type": "step",
+          "title": "Bake & Cool Completely",
+          "text": "Spread the batter evenly into the 9×13 stoneware dish and bake for 33–36 minutes. Let the brownies cool completely before glazing so the brown-butter glaze sets cleanly on top.",
+          "timers": [
+            {
+              "label": "Bake Brownies",
+              "seconds": 2040
+            }
+          ]
+        },
+        {
+          "id": "br-s6",
+          "type": "step",
+          "title": "Brown the Butter",
+          "text": "Place {{gl-butter}} unsalted butter in a light-colored saucepan over medium heat. Swirl occasionally as it melts, foams, and crackles. Once the milk solids turn deep amber-brown and smell nutty (2–3 minutes), pull immediately off the heat.",
+          "timers": [
+            {
+              "label": "Brown Butter",
+              "seconds": 150
+            }
+          ]
+        },
+        {
+          "id": "br-s7",
+          "type": "step",
+          "title": "Simmer Maple Syrup",
+          "text": "Pour {{gl-maple}} pure maple syrup into the browned butter (it will bubble vigorously). Return to medium-low heat and simmer gently for 1–2 minutes to concentrate the deep caramel color.",
+          "timers": [
+            {
+              "label": "Simmer Maple",
+              "seconds": 90
+            }
+          ]
+        },
+        {
+          "id": "br-s8",
+          "type": "step",
+          "title": "Whisk Glaze While Hot & Finish",
+          "text": "Remove from the heat and immediately whisk in {{gl-psugar}} sifted powdered sugar, {{gl-van2}} vanilla extract, {{gl-mflav}} natural maple flavoring, and a pinch of sea salt until glossy. Pour evenly over the fully cooled brownies and scatter {{gl-bacon}} crispy bacon bits over the top before the glaze sets.",
+          "tip": "Adding the natural maple flavoring off the heat keeps the aromatics from flashing off."
+        }
+      ],
+      "notes": [
+        "Alternative Mix-Ins: Fold chopped nuts or Heath Bar bits into the batter right before baking.",
+        "Alternative Ganache Topping: Skip the maple glaze and top the cooled brownie base with chocolate ganache and crushed Butterfinger bits."
+      ]
+    },
+    {
+      "id": "chili-ravioli",
+      "title": "Classic Beef-and-Bean Chili Ravioli",
+      "category": "Handmade Pasta",
+      "tagline": "Scratch semolina pasta filled with rich minced beef-and-bean chili, glazed in reduced chili-broth butter.",
+      "heroPhoto": "",
+      "heroCaption": "Semolina ravioli glazed in reduced chili-broth butter and finished with freshly grated cheddar",
+      "gallery": [],
+      "communityPhotos": [],
+      "stats": {
+        "prep": "45 min",
+        "cook": "10 min",
+        "yield": "24–30 ravioli",
+        "temp": "Stovetop"
+      },
+      "equipment": [
+        "Fine-mesh strainer & catch bowl",
+        "Sharp chef's knife & cutting board (do not use a food processor)",
+        "Pasta roller or rolling pin & ravioli stamp/cutter",
+        "Wide skillet (for glaze) + large stockpot (for boiling)",
+        "Slotted spoon & dusted sheet pan"
+      ],
+      "ingredientGroups": [
+        {
+          "name": "Semolina Pasta Dough",
+          "items": [
+            {
+              "id": "cr-sem",
+              "amount": 3,
+              "unit": "cups",
+              "grams": 500,
+              "name": "fine semolina flour (plus extra for dusting)"
+            },
+            {
+              "id": "cr-eggs",
+              "amount": 4,
+              "unit": "large",
+              "grams": 200,
+              "name": "eggs, room temperature"
+            },
+            {
+              "id": "cr-salt",
+              "amount": 0.5,
+              "unit": "tsp",
+              "grams": 3,
+              "name": "fine sea salt"
+            },
+            {
+              "id": "cr-water",
+              "amount": 2,
+              "unit": "tbsp",
+              "grams": 30,
+              "name": "warm water (1–2 tbsp, only if needed)"
+            }
+          ]
+        },
+        {
+          "name": "Chili Ravioli Filling",
+          "items": [
+            {
+              "id": "cr-chili",
+              "amount": 3,
+              "unit": "cups",
+              "grams": 720,
+              "name": "thick classic beef-and-bean chili, chilled"
+            },
+            {
+              "id": "cr-ched",
+              "amount": 1,
+              "unit": "cup",
+              "grams": 113,
+              "name": "sharp cheddar cheese, finely shredded"
+            },
+            {
+              "id": "cr-crumb",
+              "amount": 0.5,
+              "unit": "cup",
+              "grams": 55,
+              "name": "finely crushed tortilla chips or dry cornbread crumbs (binder)"
+            },
+            {
+              "id": "cr-yolk",
+              "amount": 1,
+              "unit": "large",
+              "grams": 18,
+              "name": "egg yolk (binds filling during boil)"
+            },
+            {
+              "id": "cr-pap",
+              "amount": 0.5,
+              "unit": "tsp",
+              "grams": 1,
+              "name": "smoked paprika or chili powder (optional)"
+            }
+          ]
+        },
+        {
+          "name": "Reduced Chili-Broth Butter Glaze & Finish",
+          "items": [
+            {
+              "id": "cr-broth",
+              "amount": 0.75,
+              "unit": "cup",
+              "grams": 180,
+              "name": "reserved chili liquid (top off with beef broth if needed)"
+            },
+            {
+              "id": "cr-but",
+              "amount": 4,
+              "unit": "tbsp",
+              "grams": 57,
+              "name": "unsalted butter, cold and cubed"
+            },
+            {
+              "id": "cr-vin",
+              "amount": 1,
+              "unit": "tsp",
+              "grams": 5,
+              "name": "apple cider vinegar or fresh lime juice"
+            },
+            {
+              "id": "cr-top",
+              "amount": 0.5,
+              "unit": "cup",
+              "grams": 50,
+              "name": "freshly grated sharp cheddar or Parmesan (for serving)"
+            }
+          ]
+        }
+      ],
+      "steps": [
+        {
+          "id": "cr-s1",
+          "type": "step",
+          "title": "Make & Rest the Semolina Dough",
+          "text": "Mound {{cr-sem}} semolina flour and {{cr-salt}} sea salt on a board, crack {{cr-eggs}} eggs into the center, and work into a firm, smooth dough (adding up to {{cr-water}} warm water only if dry). Knead 8–10 minutes, wrap tightly, and rest at room temperature for 30 minutes.",
+          "timers": [
+            {
+              "label": "Knead Dough",
+              "seconds": 540
+            },
+            {
+              "label": "Rest Dough",
+              "seconds": 1800
+            }
+          ]
+        },
+        {
+          "id": "cr-s2",
+          "type": "step",
+          "title": "Drain Chili & Reserve the Broth",
+          "text": "Set a fine-mesh strainer over a bowl and pour in {{cr-chili}} chilled chili. Press gently with the back of a spoon for 5 minutes to separate thick solids from liquid. Save the liquid for the glaze—add beef broth if needed to reach {{cr-broth}}.",
+          "timers": [
+            {
+              "label": "Drain Chili",
+              "seconds": 300
+            }
+          ]
+        },
+        {
+          "id": "cr-s3",
+          "type": "step",
+          "title": "Mince by Hand — Don't Puree",
+          "text": "Transfer the drained chili solids to a cutting board and run a chef's knife through them until finely minced (about pea-sized). Avoid a food processor so the beans keep clean texture instead of turning pasty."
+        },
+        {
+          "id": "cr-s4",
+          "type": "step",
+          "title": "Bind & Chill the Filling",
+          "text": "Fold the minced chili with {{cr-ched}} sharp cheddar, {{cr-crumb}} binder crumbs, {{cr-yolk}} egg yolk, and optional {{cr-pap}} smoked paprika. Cover and chill 30 minutes until scoopable.",
+          "timers": [
+            {
+              "label": "Chill Filling",
+              "seconds": 1800
+            }
+          ]
+        },
+        {
+          "id": "cr-s5",
+          "type": "step",
+          "title": "Roll, Fill & Seal Ravioli",
+          "text": "Roll rested dough into thin sheets. Spoon rounded tablespoons of chilled filling onto the bottom sheet, brush lightly with water around each mound, lay the top sheet over, press out all air pockets, and cut/seal. Rest on a semolina-dusted sheet pan."
+        },
+        {
+          "id": "cr-sync",
+          "type": "parallel",
+          "title": "Finish Glaze & Boil Ravioli Together",
+          "offsetNote": "Start Track A 2 minutes before dropping ravioli in Track B so both hit the plate piping hot.",
+          "tracks": [
+            {
+              "id": "cr-sync-a",
+              "label": "Track A: Chili-Butter Glaze",
+              "text": "Simmer {{cr-broth}} reserved chili liquid in a wide skillet over medium heat until reduced by half (4–5 minutes). Drop heat to low, whisk in {{cr-but}} cold cubed butter a few pieces at a time until glossy, and stir in {{cr-vin}} cider vinegar or lime juice.",
+              "timers": [
+                {
+                  "label": "Reduce Chili Broth",
+                  "seconds": 270
+                }
+              ]
+            },
+            {
+              "id": "cr-sync-b",
+              "label": "Track B: Boil Ravioli",
+              "text": "Bring a large pot of well-salted water to a gentle boil (not a violent rolling boil). Drop ravioli in batches and cook 3–4 minutes until they float and the seams are tender.",
+              "timers": [
+                {
+                  "label": "Boil Chili Ravioli",
+                  "seconds": 210
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "cr-s6",
+          "type": "step",
+          "title": "Glaze & Plate",
+          "text": "Transfer cooked ravioli with a slotted spoon directly into the skillet of chili-butter glaze with a splash of pasta water. Toss gently for 30 seconds to coat, plate immediately, and finish with {{cr-top}} freshly grated sharp cheddar or Parmesan."
+        }
+      ],
+      "notes": [
+        "Leftover day-old chili drains cleanest and has deeper flavor than freshly simmered chili.",
+        "Keep the finish clean—just freshly grated sharp cheddar or Parmesan right over the glossy glaze."
+      ]
+    },
+    {
+      "id": "pork-mushroom-ravioli",
+      "title": "Pork, Caramelized Onion, Mushroom & Spinach Ravioli",
+      "category": "Handmade Pasta",
+      "tagline": "Savory ground pork, sweet caramelized onions, mushrooms, and ricotta in fresh semolina pasta with velvety cream-cheese Alfredo.",
+      "heroPhoto": "",
+      "heroCaption": "Scratch semolina ravioli finished in homemade velvety cream-cheese Alfredo sauce",
+      "gallery": [],
+      "communityPhotos": [],
+      "stats": {
+        "prep": "60 min",
+        "cook": "15 min",
+        "yield": "30–36 ravioli",
+        "temp": "Stovetop"
+      },
+      "equipment": [
+        "Large skillet (for onions, pork, and mushrooms)",
+        "Food processor (for pulsing filling)",
+        "Heavy saucepan & whisk (for Alfredo sauce)",
+        "Pasta roller & ravioli cutter/stamp",
+        "Large stockpot & slotted spoon"
+      ],
+      "ingredientGroups": [
+        {
+          "name": "Semolina Pasta Dough",
+          "items": [
+            {
+              "id": "pr-sem",
+              "amount": 3,
+              "unit": "cups",
+              "grams": 500,
+              "name": "semolina flour"
+            },
+            {
+              "id": "pr-deggs",
+              "amount": 4,
+              "unit": "large",
+              "grams": 200,
+              "name": "eggs, room temperature"
+            },
+            {
+              "id": "pr-water",
+              "amount": 2,
+              "unit": "tbsp",
+              "grams": 30,
+              "name": "water, as needed"
+            }
+          ]
+        },
+        {
+          "name": "Savory Pork & Mushroom Filling",
+          "items": [
+            {
+              "id": "pr-but1",
+              "amount": 1,
+              "unit": "tbsp",
+              "grams": 14,
+              "name": "butter"
+            },
+            {
+              "id": "pr-onion",
+              "amount": 1,
+              "unit": "large",
+              "grams": 225,
+              "name": "onion, thinly sliced"
+            },
+            {
+              "id": "pr-gsalt",
+              "amount": 1,
+              "unit": "tsp",
+              "grams": 5,
+              "name": "garlic salt, to taste (for caramelizing onions)"
+            },
+            {
+              "id": "pr-pork",
+              "amount": 1.5,
+              "unit": "lbs",
+              "grams": 680,
+              "name": "ground pork"
+            },
+            {
+              "id": "pr-garlic",
+              "amount": 4,
+              "unit": "cloves",
+              "grams": 12,
+              "name": "garlic, minced"
+            },
+            {
+              "id": "pr-mush",
+              "amount": 1.5,
+              "unit": "cups",
+              "grams": 115,
+              "name": "mushrooms, chopped"
+            },
+            {
+              "id": "pr-spin",
+              "amount": 2,
+              "unit": "handfuls",
+              "grams": 60,
+              "name": "baby spinach"
+            },
+            {
+              "id": "pr-ric",
+              "amount": 1.25,
+              "unit": "cups",
+              "grams": 310,
+              "name": "ricotta cheese (1 to 1.5 cups)"
+            },
+            {
+              "id": "pr-parm1",
+              "amount": 0.5,
+              "unit": "cup",
+              "grams": 50,
+              "name": "Parmesan cheese, grated"
+            },
+            {
+              "id": "pr-egg",
+              "amount": 1,
+              "unit": "large",
+              "grams": 50,
+              "name": "whole egg"
+            },
+            {
+              "id": "pr-yolks",
+              "amount": 2,
+              "unit": "large",
+              "grams": 36,
+              "name": "egg yolks"
+            }
+          ]
+        },
+        {
+          "name": "Velvety Cream-Cheese Alfredo Sauce",
+          "items": [
+            {
+              "id": "al-but",
+              "amount": 8,
+              "unit": "tbsp",
+              "grams": 113,
+              "name": "unsalted butter (1 stick), cut into chunks"
+            },
+            {
+              "id": "al-cc",
+              "amount": 16,
+              "unit": "oz",
+              "grams": 454,
+              "name": "full-fat cream cheese (2 blocks), softened & cubed"
+            },
+            {
+              "id": "al-cream",
+              "amount": 2,
+              "unit": "cups",
+              "grams": 480,
+              "name": "heavy whipping cream (1 pint / 16 oz carton)"
+            },
+            {
+              "id": "al-parm",
+              "amount": 1.5,
+              "unit": "cups",
+              "grams": 150,
+              "name": "freshly grated Parmesan cheese"
+            },
+            {
+              "id": "al-gpow",
+              "amount": 1.5,
+              "unit": "tsp",
+              "grams": 5,
+              "name": "garlic powder (1 to 1.5 tsp, to taste)"
+            },
+            {
+              "id": "al-pep",
+              "amount": 0.5,
+              "unit": "tsp",
+              "grams": 1,
+              "name": "freshly cracked black pepper (optional)"
+            },
+            {
+              "id": "al-herb",
+              "amount": 1,
+              "unit": "tsp",
+              "grams": 1,
+              "name": "dried Italian herbs (optional finish)"
+            }
+          ]
+        }
+      ],
+      "steps": [
+        {
+          "id": "pr-s1",
+          "type": "step",
+          "title": "Mix & Rest Pasta Dough",
+          "text": "Combine {{pr-sem}} semolina flour and {{pr-deggs}} eggs (adding splashes of water as needed) until you have a smooth, firm dough. Knead 8–10 minutes, wrap tightly, and rest 30 minutes.",
+          "timers": [
+            {
+              "label": "Rest Pasta Dough",
+              "seconds": 1800
+            }
+          ]
+        },
+        {
+          "id": "pr-s2",
+          "type": "step",
+          "title": "Caramelize the Onions",
+          "text": "Melt {{pr-but1}} butter in a large skillet over medium-low heat. Add {{pr-onion}} thinly sliced onion and {{pr-gsalt}} garlic salt, cooking slowly until deep golden and sweet (15–20 minutes). Set aside.",
+          "timers": [
+            {
+              "label": "Caramelize Onions",
+              "seconds": 1080
+            }
+          ]
+        },
+        {
+          "id": "pr-s3",
+          "type": "step",
+          "title": "Brown Pork, Mushrooms & Spinach",
+          "text": "In the same skillet over medium-high heat, brown {{pr-pork}} ground pork. Stir in {{pr-garlic}} minced garlic and {{pr-mush}} chopped mushrooms until tender and moisture cooks off, then fold in {{pr-spin}} baby spinach until wilted. Stir the caramelized onions back in."
+        },
+        {
+          "id": "pr-s4",
+          "type": "step",
+          "title": "Pulse & Chill Completely",
+          "text": "Pulse the cooked meat-and-vegetable mixture briefly in a food processor for a fine, even filling texture. Spread onto a tray and chill completely in the refrigerator (about 30 minutes) before adding cheeses and eggs.",
+          "timers": [
+            {
+              "label": "Chill Filling",
+              "seconds": 1800
+            }
+          ],
+          "tip": "Sous-Chef Break: While the filling chills and the dough rests, wash the skillet and processor bowl and clear your rolling station."
+        },
+        {
+          "id": "pr-s5",
+          "type": "step",
+          "title": "Fold Cheeses & Eggs, Then Fill Ravioli",
+          "text": "Fold {{pr-ric}} ricotta, {{pr-parm1}} Parmesan, {{pr-egg}} whole egg, and {{pr-yolks}} egg yolks into the chilled filling. Roll out thin pasta sheets, spoon filling mounds, brush edges with water, seal tightly without air pockets, and cut."
+        },
+        {
+          "id": "pr-sync",
+          "type": "parallel",
+          "title": "Build Alfredo Sauce & Boil Ravioli Together",
+          "offsetNote": "Start Track A ~6 minutes ahead; drop ravioli into Track B once the heavy cream is smoothly blended into the Alfredo.",
+          "tracks": [
+            {
+              "id": "pr-sync-a",
+              "label": "Track A: Velvety Cream-Cheese Alfredo",
+              "text": "Over medium heat, whisk {{al-but}} butter and {{al-cc}} cubed cream cheese continuously until completely melted and lump-free (4–6 min). Pour in {{al-cream}} heavy cream and whisk until steaming and smooth (3–4 min—do not hard boil). Drop to low, whisk in {{al-parm}} Parmesan a handful at a time, and season with {{al-gpow}} garlic powder, optional {{al-pep}} black pepper, and {{al-herb}} Italian herbs.",
+              "timers": [
+                {
+                  "label": "Melt Butter & Cream Cheese",
+                  "seconds": 300
+                },
+                {
+                  "label": "Blend Heavy Cream",
+                  "seconds": 210
+                }
+              ]
+            },
+            {
+              "id": "pr-sync-b",
+              "label": "Track B: Boil Ravioli",
+              "text": "Bring a large pot of well-salted water to a gentle boil. Drop ravioli in batches and cook 3–4 minutes until they float and the edges are tender.",
+              "timers": [
+                {
+                  "label": "Boil Pork Ravioli",
+                  "seconds": 210
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "pr-s6",
+          "type": "step",
+          "title": "Coat & Serve",
+          "text": "Use a slotted spoon to lift ravioli directly into the warm Alfredo sauce. If the sauce tightens up, whisk in a tablespoon or two of starchy pasta water to loosen it back to velvet, and serve immediately."
+        }
+      ],
+      "notes": [
+        "Use garlic powder rather than garlic salt in the Alfredo—the Parmesan already brings plenty of salt.",
+        "Grating Parmesan fresh from a block avoids anti-caking starches and keeps the sauce silky."
+      ]
+    },
+    {
+      "id": "lard-flour-tortillas",
+      "title": "Homemade Lard-Based Flour Tortillas",
+      "category": "Breads & Doughs",
+      "tagline": "Tender, blistered, cast-iron cooked scratch flour tortillas made with just four pantry staples.",
+      "heroPhoto": "",
+      "heroCaption": "Blistered homemade lard flour tortillas fresh off a hot cast-iron skillet",
+      "gallery": [],
+      "communityPhotos": [],
+      "stats": {
+        "prep": "15 min",
+        "cook": "12 min",
+        "yield": "10–12 tortillas",
+        "temp": "Med-High Skillet"
+      },
+      "equipment": [
+        "Well-seasoned cast-iron skillet or comal",
+        "Mixing bowl",
+        "Rolling pin",
+        "Clean kitchen towel or tortilla warmer"
+      ],
+      "ingredientGroups": [
+        {
+          "name": "Tortilla Dough",
+          "items": [
+            {
+              "id": "tf-flour",
+              "amount": 3,
+              "unit": "cups",
+              "grams": 360,
+              "name": "all-purpose flour (plus extra for rolling)"
+            },
+            {
+              "id": "tf-lard",
+              "amount": 0.333,
+              "unit": "cup",
+              "grams": 68,
+              "name": "quality lard (cold or room temp)"
+            },
+            {
+              "id": "tf-salt",
+              "amount": 1,
+              "unit": "tsp",
+              "grams": 6,
+              "name": "fine sea salt"
+            },
+            {
+              "id": "tf-water",
+              "amount": 1,
+              "unit": "cup",
+              "grams": 240,
+              "name": "warm-to-hot water (add gradually)"
+            }
+          ]
+        }
+      ],
+      "steps": [
+        {
+          "id": "tf-s1",
+          "type": "step",
+          "title": "Work Lard into Flour",
+          "text": "Whisk {{tf-flour}} all-purpose flour and {{tf-salt}} salt in a bowl. Rub {{tf-lard}} lard into the flour with your fingertips until the mixture resembles coarse, sandy crumbs."
+        },
+        {
+          "id": "tf-s2",
+          "type": "step",
+          "title": "Hydrate & Knead",
+          "text": "Pour in {{tf-water}} warm-to-hot water a little at a time, mixing until a shaggy dough forms. Turn onto a counter and knead 3–5 minutes until smooth, soft, and no longer sticky.",
+          "timers": [
+            {
+              "label": "Knead Dough",
+              "seconds": 240
+            }
+          ]
+        },
+        {
+          "id": "tf-s3",
+          "type": "step",
+          "title": "Rest the Dough",
+          "text": "Cover the dough with a damp towel or inverted bowl and rest 20–30 minutes so the gluten relaxes—this is what lets you roll them paper-thin without springing back.",
+          "timers": [
+            {
+              "label": "Rest Dough",
+              "seconds": 1500
+            }
+          ]
+        },
+        {
+          "id": "tf-s4",
+          "type": "step",
+          "title": "Divide & Roll Thin",
+          "text": "Divide into 10–12 equal balls. Working one at a time on a lightly floured surface, roll each ball into a thin, nearly translucent 7–8 inch circle."
+        },
+        {
+          "id": "tf-s5",
+          "type": "step",
+          "title": "Blister on Dry Cast Iron",
+          "text": "Heat a dry cast-iron skillet over medium-high heat until hot. Lay a tortilla flat and cook 30–45 seconds until bubbles puff up and golden-brown spots appear underneath, then flip for another 20–30 seconds. Stack inside a clean towel so they steam soft.",
+          "timers": [
+            {
+              "label": "First Side",
+              "seconds": 40
+            },
+            {
+              "label": "Second Side",
+              "seconds": 25
+            }
+          ]
+        }
+      ],
+      "notes": [
+        "Wrapping cooked tortillas immediately in a clean cloth towel traps steam and keeps them pliable.",
+        "Adjust water by a tablespoon depending on kitchen humidity—warm water melts the lard slightly for maximum tenderness."
+      ]
+    }
+  ]
+}
